@@ -1,8 +1,8 @@
 # The Blanket Has Custody
 
 [![make.fun](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31)
-[![rank](https://make.fun/badge/lightxa/makefun-u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31-v7/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31)
-[![reward](https://make.fun/badge/lightxa/makefun-u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31-v7/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31)
+[![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31/lightxa/makefun-u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31-v7/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31)
+[![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31/lightxa/makefun-u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31-v7/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31)
 
 One original line, under 140 characters: the text an alarm clock sends
 after the fifth snooze.
